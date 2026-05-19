@@ -1,0 +1,20 @@
+{
+  "name": "@repo/ai",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ai": "^4.1.0",
+    "@ai-sdk/groq": "^1.1.0",
+    "@ai-sdk/anthropic": "^1.1.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
